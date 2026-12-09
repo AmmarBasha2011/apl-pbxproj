@@ -1,20 +1,20 @@
 {
-  "name": "pbxproj",
-  "package": "pbxproj",
-  "version": "1.0.0",
-  "title": "مكتبة pbxproj — مكتبة pbxproj للغة APL للغة APL",
-  "description": "مكتبة pbxproj للغة APL. كلمات عربية للغة APL تلف حزمة pbxproj.",
-  "entry": "pbxproj_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pbxproj"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pbxproj"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pbxproj"
+ "name": "pbxproj",
+ "package": "pbxproj",
+ "version": "1.0.0",
+ "title": "مكتبة pbxproj للغة APL",
+ "description": "مكتبة pbxproj للغة APL. كلمات عربية للغة APL تلف حزمة pbxproj.",
+ "entry": "pbxproj_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pbxproj"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pbxproj"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pbxproj"
 }
