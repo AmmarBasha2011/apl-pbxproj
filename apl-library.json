@@ -3,7 +3,7 @@
  "package": "pbxproj",
  "version": "1.0.0",
  "title": "مكتبة pbxproj للغة APL",
- "description": "مكتبة pbxproj للغة APL. كلمات عربية للغة APL تلف حزمة pbxproj.",
+ "description": "تعديل مشاريع Xcode بأسماء عربية: الكائنات والجذور والمفاتيح.",
  "entry": "pbxproj_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
